@@ -1,61 +1,58 @@
-# AI Data & Language Specialist Portfolio
+# Desiree Billy Udo-Inyang | AI Data & Language Specialist
 
-**AI Data Annotation | AI Response Evaluation | Search Relevance | Linguistic Quality**
+**AI Data Annotation · AI Response Evaluation · Search Relevance · Linguistic Quality Assurance**
 
-Welcome to my professional portfolio. This repository demonstrates my approach to structured annotation, language-focused data work, AI response evaluation, and quality assurance.
+I am a Biochemistry graduate and English-language professional with 6+ years of teaching experience and experience completing online data tasks through OneForma, Clickworker, and UHRS. I am building practical capability in AI data annotation, language-focused evaluation, and data quality.
 
-## Professional Profile
+My strengths include careful reading, instruction following, language comprehension, structured decision-making, and clear written rationales. I am particularly interested in AI data annotation, response evaluation, search relevance, transcription quality, and linguistic QA.
 
-I am a Biochemistry graduate and English-language professional with over six years of teaching experience, alongside experience completing online data tasks through platforms including OneForma, Clickworker, and UHRS.
-
-My work and development interests sit at the intersection of language, data quality, and AI systems. I bring strong written-English comprehension, careful instruction following, attention to detail, and the ability to explain annotation decisions clearly.
-
-I am particularly interested in AI data annotation, linguistic evaluation, search relevance, response quality assessment, and language-focused AI projects.
-
-## Core Skills
+## Core competencies
 
 - Text classification and sentiment annotation
 - AI-generated response evaluation
 - Search relevance assessment
-- Data categorisation and label consistency
-- Quality checks and error identification
-- Guideline interpretation and instruction following
-- Written-English comprehension and language analysis
-- Clear rationale writing and evidence-based decisions
+- Intent classification and entity extraction
+- Annotation quality checks and error identification
+- Guideline interpretation and consistent label application
+- Written-English comprehension and linguistic quality review
+- Evidence-based rationale writing
 
-## Tools and Professional Development
+## Tools and learning
 
 - Google Sheets and spreadsheet-based data organisation
 - Label Studio — currently developing practical proficiency
-- Microsoft Word, PowerPoint, Google Docs, and collaborative online tools
-- Generative AI and prompt-engineering coursework
+- Microsoft Word, PowerPoint, Google Docs, and online collaboration tools
 - Excelerate Prompt Engineering Internship
-- Google and IBM Generative AI learning programmes
+- Google and IBM Generative AI coursework
 
-I list tools as skills only where I have used them; tools still being learned are identified as in progress.
+I distinguish tools I am currently learning from tools I can already use; I do not present an in-progress skill as completed expertise.
 
-## Portfolio Projects
+## Selected portfolio projects
 
-The projects below are self-directed demonstrations created to show my methods and decision-making. They are not presented as paid client assignments or confidential production work.
+All projects below are self-directed practice demonstrations using original or fictional examples. They are not presented as paid client assignments, production work, or confidential datasets.
 
-| Project | What it demonstrates |
+| Project | Evidence demonstrated |
 |---|---|
-| [AI Response Evaluation](projects/ai-response-evaluation.md) | Assessing instruction following, accuracy, relevance, clarity, and completeness |
-| [Sentiment Analysis](projects/sentiment-analysis.md) | Applying text labels consistently and handling mixed sentiment |
-| [Data Quality Checks](projects/data-quality-checks.md) | Identifying inconsistent labels, missing values, and ambiguous examples |
-| [Search Relevance Evaluation](projects/search-relevance-evaluation.md) | Matching user intent to search results and explaining relevance decisions |
+| [AI Response Evaluation](projects/ai-response-evaluation.md) | Rubric-based assessment of instruction following, accuracy, relevance, clarity, and completeness |
+| [Sentiment Analysis](projects/sentiment-analysis.md) | Text classification, mixed sentiment, and annotation rationale |
+| [Data Quality Checks](projects/data-quality-checks.md) | Error detection, missing values, consistency checks, and correction decisions |
+| [Search Relevance Evaluation](projects/search-relevance-evaluation.md) | Query intent, result relevance, and evidence-based judgments |
+| [Intent Classification & Entity Extraction](projects/intent-classification-entity-extraction.md) | Structured labels, entity extraction, and ambiguity handling |
+| [Linguistic Quality Review](projects/linguistic-quality-review.md) | Transcription conventions, dialect preservation, code-switching, and uncertainty handling |
 
-## Professional Experience
+## Professional experience
 
-- **Online English Tutor — Bizmates** (2025–present): Teaching business and conversational English to adult professionals, adapting lessons to learner needs and supporting communication, fluency, grammar, and pronunciation.
-- **Online English Tutor — NativeCamp** (2024–2025): Delivering online English lessons to learners with varied proficiency levels.
-- **English Teaching Roles — Beryl Brooks Premiere, Clitter House Schools, and Degees College:** Additional teaching experience across online and in-person settings.
+- **Bizmates — Online English Tutor** (2025–present): Teach business and conversational English to adult professionals, adapting lessons to learner needs and supporting fluency, grammar, pronunciation, and workplace communication.
+- **NativeCamp — Online English Tutor** (2024–2025): Deliver online English lessons to learners with varied proficiency levels.
+- **Beryl Brooks Premiere — Online English Teaching Role** (March 2023–February 2025).
+- **Clitter House Schools — Teaching Role** (2020–2023).
+- **Degees College — Teaching Role** (2019–2020).
 
-My teaching background strengthens my ability to interpret language in context, recognise meaning and ambiguity, and communicate feedback constructively.
+My teaching experience strengthens my ability to interpret language in context, recognise ambiguity, explain decisions, and give constructive feedback.
 
-## Education and Certifications
+## Education and certifications
 
-- B.Sc. Biochemistry — University of Port Harcourt
+- B.Sc. Biochemistry — University of Port Harcourt (2013–2017)
 - 120-hour TEFL Certificate — Teacher Record
 - EF SET English Certificate — C2
 - Oxford University Press ELTOC
@@ -69,4 +66,4 @@ My teaching background strengthens my ability to interpret language in context, 
 
 ---
 
-**Transparency note:** Portfolio examples are independent practice demonstrations unless explicitly stated otherwise. No confidential client data or proprietary task material is included.
+**Transparency:** Practice projects are clearly identified as independent demonstrations. No confidential client data, proprietary task material, or invented client outcomes are included.
