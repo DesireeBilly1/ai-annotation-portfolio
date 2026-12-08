@@ -38,6 +38,7 @@ All projects below are self-directed practice demonstrations using original or f
 | [Data Quality Checks](projects/data-quality-checks.md) | Error detection, missing values, consistency checks, and correction decisions |
 | [Search Relevance Evaluation](projects/search-relevance-evaluation.md) | Query intent, result relevance, and evidence-based judgments |
 | [Intent Classification & Entity Extraction](projects/intent-classification-entity-extraction.md) | Structured labels, entity extraction, and ambiguity handling |
+| [Customer Message Intent Annotation](projects/customer-message-intent-annotation.md) | 20 annotated customer messages, guideline-based intent labels, rationales, and completeness checks |
 | [Linguistic Quality Review](projects/linguistic-quality-review.md) | Transcription conventions, dialect preservation, code-switching, and uncertainty handling |
 
 ## Professional experience
