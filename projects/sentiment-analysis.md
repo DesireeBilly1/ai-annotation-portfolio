@@ -14,8 +14,9 @@ Each text sample receives one sentiment label:
 - Positive: Expresses satisfaction, happiness, praise, or approval.
 - Negative: Expresses dissatisfaction, frustration, criticism, or disappointment.
 - Neutral: Provides information without a clear positive or negative sentiment.
+- Mixed: Clearly expresses both positive and negative sentiment.
 
-When a statement contains mixed opinions, consider its overall meaning rather than labeling it based on a single word.
+This practice exercise includes a Mixed label. In a real task, the annotator must use only the labels permitted by the supplied schema. If Mixed is not available, follow the project's specific rule for mixed opinions and flag uncertain cases rather than inventing a new label.
 
 Annotated Examples
 
