@@ -40,6 +40,11 @@ All projects below are self-directed practice demonstrations using original or f
 | [Customer Message Intent Annotation](projects/customer-message-intent-annotation.md) | 20 annotated customer messages, guideline-based intent labels, rationales, and completeness checks |
 | [Linguistic Quality Review](projects/linguistic-quality-review.md) | Transcription conventions, dialect preservation, code-switching, and uncertainty handling |
 
+
+## In-progress practical exercise
+
+- [Label Studio Customer Intent Classification](projects/label-studio-customer-intent/README.md) — a prepared synthetic dataset and single-choice labelling configuration. **This exercise is not yet marked complete**; the annotations, exported results, screenshots, and quality review must be added after the hands-on run.
+
 ## Professional experience
 
 - **Bizmates — Online English Tutor** (February 2025–present): Teach business and conversational English to Japanese adult professionals, adapting lessons to learner needs and supporting fluency, grammar, pronunciation, and workplace communication.
