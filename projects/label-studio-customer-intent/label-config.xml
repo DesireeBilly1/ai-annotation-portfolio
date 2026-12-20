@@ -1,0 +1,17 @@
+<View>
+  <Header value="Customer Message Intent Classification" />
+  <Text name="message" value="$text" />
+  <Header value="Select the primary intent" />
+  <Choices name="intent" toName="message" choice="single" showInLine="false">
+    <Choice value="Billing" />
+    <Choice value="Account" />
+    <Choice value="Delivery" />
+    <Choice value="Product" />
+    <Choice value="Refund" />
+    <Choice value="Cancellation" />
+    <Choice value="Technical Support" />
+    <Choice value="Other" />
+    <Choice value="Unclear" />
+    <Choice value="Skip" />
+  </Choices>
+</View>
