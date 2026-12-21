@@ -22,6 +22,7 @@ This section contains readable Markdown portfolio copies prepared from the inter
 
 ## Week 4 — Research workflow and reporting
 - [AI-assisted Research Workflow and Prompt Repository](week-4-internship-deliverables.md) — research focus, methodology, eight-stage workflow, validation checkpoints, prompt repository, and best practices.
+- [Final Internship Presentation](week-4-final-internship-presentation.md) — slide-by-slide summary of the final presentation.
 
 ## Skills demonstrated
 - RCTFC prompt design: Role, Context, Task, Format, Constraints.
