@@ -4,35 +4,35 @@
 **Programme:** Excelerate Prompt Engineering Internship  
 **Portfolio section:** Prompt Engineering, AI Evaluation & Responsible Research
 
-This section documents practical work completed during the internship. The files below are readable Markdown portfolio copies prepared from the internship source documents.
+This section contains readable Markdown portfolio copies prepared from the internship source documents. It is organised by programme week.
 
 ## Week 1 — Prompt design
-- [Prompt Design Logbook](week-1-prompt-design-logbook.md) — three research scenarios (market research, literature review, and policy/trend analysis), with initial and revised RCTFC prompts, output observations, and iteration lessons.
-- [Prompt Framework Template Library](week-1-prompt-framework-template-library.md) — six reusable RCTFC templates and a quality checklist.
-- Prompt Iteration Reflection Report — source document located; Markdown copy still to be added.
+- [Prompt Design Logbook](week-1-prompt-design-logbook.md) — prompt experiments across market research, literature review, and policy/trend analysis.
+- [Prompt Framework Template Library](week-1-prompt-framework-template-library.md) — reusable RCTFC prompt templates.
+- [Prompt Iteration Reflection Report](week-1-prompt-iteration-reflection-report.md) — comparison of initial and refined prompts, including changes and lessons learned.
 
 ## Week 2 — Prompt experimentation and evaluation
-- Prompt experimentation report comparing prompt versions — source document located; Markdown copy still to be added.
-- Output evaluation matrix — original DOCX, PDF and XLSX files located; readable portfolio copy still to be added.
-- Prompt optimisation recommendations — source document located; Markdown copy still to be added.
+- [Prompt Engineering Deliverables](week-2-prompt-engineering-deliverables.md) — prompt experimentation, output summaries, comparative evaluation, and optimisation work.
+- [Output Evaluation Matrix](week-2-output-evaluation-matrix.md) — scoring methodology, criteria, comparisons, limitations, and best-performing prompt.
+- [Prompt Optimization Recommendations](week-2-prompt-optimization-recommendations.md) — findings, design strategies, lessons, and future testing plan.
 
-## Week 3 — Research validation
-- Research validation work focused on classifying claims as **Verified**, **Partially Verified**, or **Unsupported**, and identifying unsupported statements, hallucination risks, and bias.
-- **Evidence limitation:** the complete original 10-claim validation matrix has not yet been recovered for publication; this section should not be treated as a complete evidence set until that source is added.
+## Week 3 — Research validation and responsible review
+- [Research Validation and Responsible Review](week-3-research-validation-and-responsible-review.md) — records the validation categories and Week 3 activities explicitly described in the final internship presentation.
+- **Evidence limitation:** the original detailed Week 3 Research Validation Matrix / 10-claim worksheet was not among the retrievable source files. The Week 3 page is therefore a transparent summary, not a replacement for the missing claim-by-claim evidence.
 
-## Week 4 — AI-assisted research workflow
-- AI-assisted research workflow blueprint, prompt repository and best-practices guide, and final internship presentation — source documents located; portfolio copies still to be added.
+## Week 4 — Research workflow and reporting
+- [AI-assisted Research Workflow and Prompt Repository](week-4-internship-deliverables.md) — research focus, methodology, eight-stage workflow, validation checkpoints, prompt repository, and best practices.
 
-## Methods and skills demonstrated
+## Skills demonstrated
 - RCTFC prompt design: Role, Context, Task, Format, Constraints.
-- Controlled prompt iteration and comparison.
-- Rubric-based AI output evaluation.
-- Identification of hallucination, unsupported claims, and bias risks.
-- Evidence checking and claim classification.
-- Workflow design, documentation, and human oversight.
+- Prompt iteration and comparative experimentation.
+- Rubric-based output evaluation.
+- Hallucination, unsupported-claim, and bias-risk review.
+- Claim validation and evidence boundaries.
+- AI-assisted research workflow design, documentation, and human oversight.
 
 ## Transparency
-These materials are internship deliverables and learning evidence. They should not be interpreted as paid client work or production deployments. AI-generated claims and references require independent verification; the portfolio records the importance of that validation rather than implying that prompt instructions alone guarantee factual accuracy.
+These are internship deliverables and learning evidence, not paid client projects or production deployments. Some early prompt exercises explicitly describe output summaries as illustrative or provisional. Scores and conclusions should be read with the limitations stated in the relevant reports. Prompt instructions do not replace independent fact-checking.
 
 ---
 **Author:** Desiree Billy Udo-Inyang
